@@ -1,4 +1,4 @@
-## 19 - 01 - 2018
+## **2018 - 01 - 19**
 
 ### Vad har jag gjort:
 Jag skapade ett repository och lade till en hemsida.
